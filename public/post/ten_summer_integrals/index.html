@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>
+    
+         Tani Nevins-Klein | 3&#43; Summer Integrals
+    
+</title>
+
+<link rel="stylesheet" href="/css/main.css" />
+<link rel="stylesheet" href="/css/katex.min.css" />
+<meta name="viewport" content="width=device-width, initial-scale=1" /><body><div class="header">
+    <h1><a href="/" class="site-title">Tani Nevins-Klein</a></h1>
+    <p class="description"></p>
+    <div class="main-menu">
+        <a href="/">
+            About
+        </a>
+        <a href="/architecture/">
+            Architecture
+        </a>
+        <a href="/post/">
+            Posts
+        </a>
+        <a href="/cv_f26.pdf">
+            CV
+        </a>
+</div>
+
+</div> <div class="content">
+<div class="content-header">
+<h2>3&#43; Summer Integrals</h2>
+
+        Published <i>July 26, 2023</i>
+
+</div>
+<p>Last year, with grueling effort and a little help from my friend <a href="https://www.amazon.com/Calculus-Early-Transcendentals-James-Stewart/dp/1285741552">Stewie</a>, I managed to complete my school&rsquo;s Calculus I and II courses. Those classes were perhaps the best math classes I&rsquo;ve ever taken, seamlessly weaving intuition with elegant formalism ($\delta$-$\varepsilon$ proofs, anyone?). While my summer math efforts have included tours of number theory, combinatorics, the thing that I have spent perhaps the most time on is evaluating integrals.</p>
+<p>The process of evaluating integrals encapsulates everything I love about math: a perfect balance of carefully woven principles and ingenuity. In this post, I would like to present my 3 favorite integrals I&rsquo;ve come across these past few months, arranged approximately in ascending order of difficulty.</p>
+<h3 id="1-a-simple-fourier-adjacent-integral">1. A simple, Fourier-adjacent integral</h3>
+<p>$$ \int_0^1 \cos(n\pi x) \sin(m \pi x) dx\quad m, n \in \mathbb{Z} $$
+I first came across this integral towards the end of the school year, and may be the first &ldquo;challenge&rdquo; integral I ever evaluated. After much thought, I managed to rederive the half-remembered product-to-sum identities, and reduce it to a relatively simple form. The part I found tricky at the end was coming up with a closed form expression.</p>
+<h3 id="2-a-fun-series-integral">2. A fun series integral</h3>
+<p>$$ \int_0^1 \left( \sum_{n = 1}^\infty \frac{\lfloor 2^n x \rfloor}{3^n} \right)^2 dx $$
+I believe this originally comes from an MIT integration bee problem. I dare not spoil the fun, but it is very helpful to note that $\int_0^1 = \int_0^\frac12 + \int_\frac12^1$.</p>
+<h3 id="3-huh">3. Huh?</h3>
+<p>$$ \int_1^\infty \left\{ \frac{1}{x} \right\} dx  $$</p>
+<p>where $\{x\}$ is the <a href="https://en.wikipedia.org/wiki/Fractional_part">fractional part function</a>.</p>
+<h3 id="bonus-a-really-hard-one">Bonus: a really hard one</h3>
+<p>$$ \int_{-\infty}^\infty \frac{\log \left| \zeta (1/2 + it) \right|}{1 + 4t^2} dt $$</p>
+<p>Email me if you solve this one.</p>
+
+
+<script src="https://utteranc.es/client.js"
+        repo="tnevins-klein/blog"
+        issue-term="pathname"
+        theme="github-light"
+        crossorigin="anonymous"
+        async>
+</script>
+
+
+            </div><script defer src="/js/katex.min.js"></script>
+
+<script 
+    defer 
+    src="/js/auto-render.min.js">
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          
+          
+          delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false},
+              {left: '\\(', right: '\\)', display: false},
+              {left: '\\[', right: '\\]', display: true}
+          ],
+          
+          throwOnError : false
+        });
+    });
+</script>
+    </body>
+</html>

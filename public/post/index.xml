@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Tani Nevins-Klein</title>
+    <link>http://localhost:1313/post/</link>
+    <description>Recent content in Posts on Tani Nevins-Klein</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 29 Jul 2023 09:02:40 -0400</lastBuildDate>
+    <atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reinventing a (Mathematical) Wheel</title>
+      <link>http://localhost:1313/post/gamma/</link>
+      <pubDate>Sat, 29 Jul 2023 09:02:40 -0400</pubDate>
+      <guid>http://localhost:1313/post/gamma/</guid>
+      <description>&lt;p&gt;I woke up this morning thinking about vector spaces. If that puts you off, this post is not for you. Sorry, Lin. Hello, Stocke.&lt;/p&gt;&#xA;&lt;p&gt;I had read some &lt;a href=&#34;https://www.amazon.com/Abstract-Algebra-3rd-David-Dummit/dp/0471433349&#34;&gt;Dummit and Foote&lt;/a&gt; from a dubiously sourced PDF the night prior, and my mind was spinning. After stumbling to my shelf and getting a copy of &lt;a href=&#34;https://linear.axler.net/&#34;&gt;Axler&lt;/a&gt;, I start messing with an integral that defines an inner product on the vector space of polynomials, $\mathcal{P}(x)$.&#xA;$$\langle p, q\rangle = \int_0^\infty p(x)q(x) e^{-x} dx,\quad p,q\in \mathcal{P}(x)$$&#xA;By the linearity of the integration operator:&#xA;$$\begin{align*}&#xA;&amp;amp;\int_0^\infty (a_nx^n + \cdots + a_0x^0) e^{-x} dx \\= a_n &amp;amp;\int_0^\infty x^n e^{-x} dx + \cdots + a_0 \int_0^\infty x^0 e^{-x} dx&#xA;\end{align*}$$&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Playing Chopin</title>
+      <link>http://localhost:1313/post/playing_chopin/</link>
+      <pubDate>Thu, 27 Jul 2023 18:39:36 -0400</pubDate>
+      <guid>http://localhost:1313/post/playing_chopin/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/playing_chopin/chopin.webp&#34; alt=&#34;One of two photographs ever taken of Chopin&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;The first &amp;ldquo;serious&amp;rdquo; piece I learned for piano was Chopin&amp;rsquo;s Prelude in E minor. It is a languid, lyrical piece, short and quiet with a distinctly funerary air. My edition was entirely unsuited to the emotional quality of the pieces, with a neon cover and a garish, fading blackletter announcing the composers name and the comparative difficulties of the pieces inside.&lt;/p&gt;&#xA;&lt;p&gt;I took to it quickly. I remember sitting there, timid, at the piano bench, fearing that the downstairs neighbors might make the dreaded call &lt;em&gt;diplomatically&lt;/em&gt; articulating their concerns about soundproofing, or that I wouldn&amp;rsquo;t be able to read the music at all. And yet, in two weeks, I could manage to push through it, gingerly tapping the keys for fear of disrupting the balance my teacher had emphasized, and utterly engrossed in the contour of the melody, the virtuosic (at that time, at least) climax, and that then-terrifying cadence.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>3&#43; Summer Integrals</title>
+      <link>http://localhost:1313/post/ten_summer_integrals/</link>
+      <pubDate>Wed, 26 Jul 2023 14:15:59 -0600</pubDate>
+      <guid>http://localhost:1313/post/ten_summer_integrals/</guid>
+      <description>&lt;p&gt;Last year, with grueling effort and a little help from my friend &lt;a href=&#34;https://www.amazon.com/Calculus-Early-Transcendentals-James-Stewart/dp/1285741552&#34;&gt;Stewie&lt;/a&gt;, I managed to complete my school&amp;rsquo;s Calculus I and II courses. Those classes were perhaps the best math classes I&amp;rsquo;ve ever taken, seamlessly weaving intuition with elegant formalism ($\delta$-$\varepsilon$ proofs, anyone?). While my summer math efforts have included tours of number theory, combinatorics, the thing that I have spent perhaps the most time on is evaluating integrals.&lt;/p&gt;&#xA;&lt;p&gt;The process of evaluating integrals encapsulates everything I love about math: a perfect balance of carefully woven principles and ingenuity. In this post, I would like to present my 3 favorite integrals I&amp;rsquo;ve come across these past few months, arranged approximately in ascending order of difficulty.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -2,14 +2,29 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://example.org/architecture/</loc>
+    <loc>http://localhost:1313/post/</loc>
+    <lastmod>2023-07-29T09:02:40-04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/gamma/</loc>
+    <lastmod>2023-07-29T09:02:40-04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/playing_chopin/</loc>
+    <lastmod>2023-07-27T18:39:36-04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/ten_summer_integrals/</loc>
+    <lastmod>2023-07-26T14:15:59-06:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/about/</loc>
+    <lastmod>2023-07-26T12:41:03-04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/architecture/</loc>
     <lastmod>2023-07-26T09:36:34-04:00</lastmod>
   </url><url>
-    <loc>http://example.org/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2023-07-25T15:04:25-04:00</lastmod>
   </url><url>
-    <loc>http://example.org/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
   </url><url>
-    <loc>http://example.org/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
   </url>
 </urlset>

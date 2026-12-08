@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html><title>
+<html><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>
     
         Tani Nevins-Klein 
     
@@ -10,10 +10,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" /><body>
 <div class="header header-container">
 	<div class="inner">
-		<img src="bg.jpg" class="noselect" />
+		<img src="/img/bg_2.JPG" class="noselect" />
 
 
 		<h1>Tani Nevins-Klein</h1>
+		<p class="description"></p>
 		
 		<div class="social-links">
     <a title="Github" class="icon-gh" href="https://github.com/tnevins-klein" /></a>
@@ -21,16 +22,42 @@
     <a title="Discord (epsilondeltafan)" class="icon-disc" href="#"></a>
 </div>
 		<div class="main-menu">
+        <a href="/">
+            About
+        </a>
         <a href="/architecture/">
             Architecture
+        </a>
+        <a href="/post/">
+            Posts
+        </a>
+        <a href="/cv_f26.pdf">
+            CV
         </a>
 </div>
 
 
 		<div class="content">
-			<p>Hey! I&rsquo;m <strong>Tani</strong>, a high school student passionate about computer science, music, and math. It&rsquo;s a pleasure to meet you.</p>
+			<p>Hey! I&rsquo;m <strong>Tani</strong>, a college student passionate about computer science, music, and math. It&rsquo;s a pleasure to meet you.</p>
 
 		</div>
+
+		<h3>Recent Posts</h3>
+		
+		
+		<li>
+		  <a href="http://localhost:1313/post/gamma/">Reinventing a (Mathematical) Wheel</a> - July 29, 2023
+		</li>
+	  
+		<li>
+		  <a href="http://localhost:1313/post/playing_chopin/">Playing Chopin</a> - July 27, 2023
+		</li>
+	  
+		<li>
+		  <a href="http://localhost:1313/post/ten_summer_integrals/">3&#43; Summer Integrals</a> - July 26, 2023
+		</li>
+	  
+		
 	</div>
 </div>
 
@@ -38,8 +65,24 @@
 
 <script 
     defer 
-    src="/js/auto-render.min.js"
-    onload="renderMathInElement(document.body);">
+    src="/js/auto-render.min.js">
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          
+          
+          delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false},
+              {left: '\\(', right: '\\)', display: false},
+              {left: '\\[', right: '\\]', display: true}
+          ],
+          
+          throwOnError : false
+        });
+    });
 </script>
     </body>
 </html>

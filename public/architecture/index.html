@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html><title>
+<html><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>
     
          Tani Nevins-Klein | Architecture
     
@@ -8,25 +8,37 @@
 <link rel="stylesheet" href="/css/main.css" />
 <link rel="stylesheet" href="/css/katex.min.css" />
 <meta name="viewport" content="width=device-width, initial-scale=1" /><body><div class="header">
-    <h1><a href="/">Tani Nevins-Klein</a></h1>
-    <p class="description">Rúcǐ zhēnshí de hǎo péngyǒu!</p>
+    <h1><a href="/" class="site-title">Tani Nevins-Klein</a></h1>
+    <p class="description"></p>
     <div class="main-menu">
+        <a href="/">
+            About
+        </a>
         <a href="/architecture/">
             Architecture
+        </a>
+        <a href="/post/">
+            Posts
+        </a>
+        <a href="/cv_f26.pdf">
+            CV
         </a>
 </div>
 
 </div> <div class="content">
 <div class="content-header">
 <h2>Architecture</h2>
-Published <i>July 26, 2023</i>
+
+        Published <i>July 26, 2023</i>
+
 </div>
-<p>This site uses the <a href="https://gohugo.io/">Hugo</a> static site generator with a custom theme (nicknamed <em>Stanza</em>), and is hosted on <a href="https://netlify.com">Netlify</a>. There is no CMS! I write my posts in <code>vim</code> and push them to GitHub.</p>
+<p>This site uses the <a href="https://gohugo.io/">Hugo</a> static site generator with a custom theme (nicknamed <em>Stanza</em>), and is hosted on <a href="https://netlify.com">Netlify</a>. There is no CMS! I write my posts in <code>vim</code> (or <a href="https://obsidian.md">Obsidian</a>) and push them to GitHub.</p>
 <p>The mathematical formulas are rendered with \(\LaTeX\) and <a href="https://katex.org/">KaTeX</a>. I&rsquo;m hoping to incorperate <a href="https://typst.app/">Typst</a> soon. My LaTeX and diagramming workflow are heavily inspired by Giles Castel&rsquo;s excellent <a href="https://castel.dev/post/lecture-notes-1/">series</a> on VimTeX.</p>
 <p>$$\int_0^1 f(x) dx = 4$$</p>
-<p>Aesthetically, I decided to go for a very minimal, easy to maintain design, and avoid the <a href="https://fonts.google.com">Google Fonts</a> temptation, however alluring it may be. The only JavaScript is for rendering mathematical formulas.</p>
+<p>Aesthetically, I decided to go for a very minimal, easy to maintain design, and avoid the <a href="https://fonts.google.com">Google Fonts</a> temptation, however alluring it may be. The only JavaScript is for rendering mathematical formulas and the optional comments section made with <a href="https://utteranc.es/">utterances</a>.</p>
 <h3 id="personal-hardware">Personal Hardware</h3>
 <p>I use a combination of an Intel NUC running <a href="https://archlinux.org">Arch Linux</a> and a MacBook Pro. It works, and I don&rsquo;t have much more to say than that.</p>
+
 
 <script src="https://utteranc.es/client.js"
         repo="tnevins-klein/blog"
@@ -36,12 +48,29 @@ Published <i>July 26, 2023</i>
         async>
 </script>
 
+
             </div><script defer src="/js/katex.min.js"></script>
 
 <script 
     defer 
-    src="/js/auto-render.min.js"
-    onload="renderMathInElement(document.body);">
+    src="/js/auto-render.min.js">
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          
+          
+          delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false},
+              {left: '\\(', right: '\\)', display: false},
+              {left: '\\[', right: '\\]', display: true}
+          ],
+          
+          throwOnError : false
+        });
+    });
 </script>
     </body>
 </html>

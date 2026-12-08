@@ -3,9 +3,25 @@ languageCode = 'en-us'
 
 title = 'Tani Nevins-Klein'
 theme = 'stanza'
-sectionPagesMenu = 'main'
 
 paginate = 10
+
+[menus]
+  [[menus.main]]
+    name = 'About'
+    pageRef = '/'
+    weight = 10
+  [[menus.main]]
+    name = 'Architecture'
+    pageRef = '/architecture'
+    weight = 20
+  [[menus.main]]
+    name = 'Posts'
+    pageRef = '/post'
+    weight = 30
+  [[menus.main]]
+    name = 'CV'
+    url='/cv_f26.pdf'
 
 [params]
 description = ''
@@ -14,5 +30,5 @@ githubUsername = "tnevins-klein"
 discordUsername = "epsilondeltafan"
 instagramUsername = "unclearlines"
 
-frontPageImage = "/img/bg.jpg"
+frontPageImage = "/img/bg_2.JPG"
 utterancesRepo = "tnevins-klein/blog"

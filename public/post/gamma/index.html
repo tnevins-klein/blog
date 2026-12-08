@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>
+    
+         Tani Nevins-Klein | Reinventing a (Mathematical) Wheel
+    
+</title>
+
+<link rel="stylesheet" href="/css/main.css" />
+<link rel="stylesheet" href="/css/katex.min.css" />
+<meta name="viewport" content="width=device-width, initial-scale=1" /><body><div class="header">
+    <h1><a href="/" class="site-title">Tani Nevins-Klein</a></h1>
+    <p class="description"></p>
+    <div class="main-menu">
+        <a href="/">
+            About
+        </a>
+        <a href="/architecture/">
+            Architecture
+        </a>
+        <a href="/post/">
+            Posts
+        </a>
+        <a href="/cv_f26.pdf">
+            CV
+        </a>
+</div>
+
+</div> <div class="content">
+<div class="content-header">
+<h2>Reinventing a (Mathematical) Wheel</h2>
+
+        Published <i>July 29, 2023</i>
+
+</div>
+<p>I woke up this morning thinking about vector spaces. If that puts you off, this post is not for you. Sorry, Lin. Hello, Stocke.</p>
+<p>I had read some <a href="https://www.amazon.com/Abstract-Algebra-3rd-David-Dummit/dp/0471433349">Dummit and Foote</a> from a dubiously sourced PDF the night prior, and my mind was spinning. After stumbling to my shelf and getting a copy of <a href="https://linear.axler.net/">Axler</a>, I start messing with an integral that defines an inner product on the vector space of polynomials, $\mathcal{P}(x)$.
+$$\langle p, q\rangle = \int_0^\infty p(x)q(x) e^{-x} dx,\quad p,q\in \mathcal{P}(x)$$
+By the linearity of the integration operator:
+$$\begin{align*}
+&amp;\int_0^\infty (a_nx^n + \cdots + a_0x^0) e^{-x} dx \\= a_n &amp;\int_0^\infty x^n e^{-x} dx + \cdots + a_0 \int_0^\infty x^0 e^{-x} dx
+\end{align*}$$</p>
+<p>Something about that $\int_0^\infty x^n e^{-x}$ seems kind of familiar, no? I didn&rsquo;t think so. So I proceeded, taking care to integrate by parts and evaluate my limits properly,</p>
+<p>$$\begin{align*}\int_0^\infty x^n e^{-x} dx = -x^ne^{-x} \Bigr]_0^\infty + n \int_0^\infty x^{n-1} e^{-x}dx\\\implies \int_0^\infty x^{n+1} e^{-x} dx = n \int_0^\infty x^n e^{-x} dx \\\end{align*}$$</p>
+<p>What a fascinating relationship! I wonder what happens when we consider that integral as a function of $n$? Maybe we should give it a name? (spoiler: <a href="https://en.wikipedia.org/wiki/Gamma_function">$\Gamma(n)$</a> seems like good a name as any).</p>
+<p>I then proceeded to spend the next <em>20 minutes</em> checking my work and investigating the properties of this strange new function. It was when I began an induction proof that this mysterious function was equal to $n!$ for integers that it dawned on me what I was doing.</p>
+<p>Lesson learned: don&rsquo;t do math sleep deprived. One connection trumps a dozen messy computations.</p>
+
+
+<script src="https://utteranc.es/client.js"
+        repo="tnevins-klein/blog"
+        issue-term="pathname"
+        theme="github-light"
+        crossorigin="anonymous"
+        async>
+</script>
+
+
+            </div><script defer src="/js/katex.min.js"></script>
+
+<script 
+    defer 
+    src="/js/auto-render.min.js">
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          
+          
+          delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false},
+              {left: '\\(', right: '\\)', display: false},
+              {left: '\\[', right: '\\]', display: true}
+          ],
+          
+          throwOnError : false
+        });
+    });
+</script>
+    </body>
+</html>
