@@ -8,14 +8,6 @@ paginate = 10
 
 [menus]
   [[menus.main]]
-    name = 'About'
-    pageRef = '/'
-    weight = 10
-  [[menus.main]]
-    name = 'Architecture'
-    pageRef = '/architecture'
-    weight = 20
-  [[menus.main]]
     name = 'Posts'
     pageRef = '/post'
     weight = 30
